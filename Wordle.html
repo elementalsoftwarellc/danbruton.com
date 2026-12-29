@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Wordle Game</h1>
+  <p>Guess the five-letter word:</p>
+  <div id="feedback-container"></div>
+  <div id="wordle-container">
+    <input type="text" id="guess-input" maxlength="5" />
+    <br><button id="guess-button">Guess</button>
+    <button id="reset-button">Reset</button>
+  </div>
+
+  <div id="keyboard-container">
+    <div class="keyboard-row">
+      <button class="keyboard-key">Q</button>
+      <button class="keyboard-key">W</button>
+      <button class="keyboard-key">E</button>
+      <button class="keyboard-key">R</button>
+      <button class="keyboard-key">T</button>
+      <button class="keyboard-key">Y</button>
+      <button class="keyboard-key">U</button>
+      <button class="keyboard-key">I</button>
+      <button class="keyboard-key">O</button>
+      <button class="keyboard-key">P</button>
+    </div>
+    <div class="keyboard-row">
+      <button class="keyboard-key">A</button>
+      <button class="keyboard-key">S</button>
+      <button class="keyboard-key">D</button>
+      <button class="keyboard-key">F</button>
+      <button class="keyboard-key">G</button>
+      <button class="keyboard-key">H</button>
+      <button class="keyboard-key">J</button>
+      <button class="keyboard-key">K</button>
+      <button class="keyboard-key">L</button>
+    </div>
+    <div class="keyboard-row">
+      <button class="keyboard-key">Z</button>
+      <button class="keyboard-key">X</button>
+      <button class="keyboard-key">C</button>
+      <button class="keyboard-key">V</button>
+      <button class="keyboard-key">B</button>
+      <button class="keyboard-key">N</button>
+      <button class="keyboard-key">M</button>
+    </div>
+  </div>
+
+   <!-- Additional section for color descriptions -->
+   <hr>
+   <div id="color-description" style="visibility: hidden">
+         <span class="color-square" style="background-color: green;"></span> Correct letter in the correct location
+ <br>
+      <span class="color-square" style="background-color: #c8b653;"></span> Correct letter in the incorrect location
+<br>
+      <span class="color-square" style="background-color: gray;"></span> Incorrect letter
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Left Center Right</title>
+    <script src="https://use.fontawesome.com/bab81f8891.js"></script>
+    <script>
+      function rolldice(){
+        document.getElementById('di1').className='fa fa-refresh  fa-spin'
+        document.getElementById('di2').className='fa fa-refresh  fa-spin'
+        document.getElementById('di3').className='fa fa-refresh  fa-spin'
+        setTimeout("finish()",1000);
+      }
+      function finish(){
+        if (1 + Math.floor(Math.random()*6) == 1){
+          document.getElementById('di1').className='fa fa-arrow-left';
+        } else if (1 + Math.floor(Math.random()*6) == 2){
+          document.getElementById('di1').className='fa fa-arrow-right';
+        } else if (1 + Math.floor(Math.random()*6) == 3){
+          document.getElementById('di1').className='fa fa-arrow-up';
+        }else{
+          document.getElementById('di1').className='fa fa-circle';
+        }
+          
+        if (1 + Math.floor(Math.random()*6) == 1){
+          document.getElementById('di2').className='fa fa-arrow-left';
+        } else if (1 + Math.floor(Math.random()*6) == 2){
+          document.getElementById('di2').className='fa fa-arrow-right';
+        } else if (1 + Math.floor(Math.random()*6) == 3){
+          document.getElementById('di2').className='fa fa-arrow-up';
+        }else{
+          document.getElementById('di2').className='fa fa-circle';
+        }
+        
+        if (1 + Math.floor(Math.random()*6) == 1){
+          document.getElementById('di3').className='fa fa-arrow-left';
+        } else if (1 + Math.floor(Math.random()*6) == 2){
+          document.getElementById('di3').className='fa fa-arrow-right';
+        } else if (1 + Math.floor(Math.random()*6) == 3){
+          document.getElementById('di3').className='fa fa-arrow-up';
+        }else{
+          document.getElementById('di3').className='fa fa-circle';
+        }
+        //setTimeout("finish()",1000);
+      }
+    </script>
+  </head>
+  <body onload=rolldice()>
+    <div style="position:absolute;left:50vw;top:15vh;border:1px solid gray;width:50px;height:50px;text-align:center"><i id=di1 style="margin:10px;font-size:30px;" class="fa fa-refresh  fa-spin"></i></div>
+        <div style="position:absolute;left:60vw;top:30vh;border:1px solid gray;width:50px;height:50px;text-align:center"><i id=di2 style="margin:10px;font-size:30px;" class="fa fa-refresh  fa-spin"></i></div>
+        <div style="position:absolute;left:40vw;top:30vh;border:1px solid gray;width:50px;height:50px;text-align:center"><i id=di3  style="margin:10px;font-size:30px;" class="fa fa-refresh  fa-spin"></i></div>
+        <div onclick="rolldice()" id=di4 style="position:absolute;left:50vw;top:45vh;border:1px solid gray;width:50px;height:50px;text-align:center;">
+          <div style="padding-top:14px;font-size:10px;"><b>ROLL<br>DICE</b></div></div>
+
+  </body>
+  
+</html>
+

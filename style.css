@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+  }
+  
+  h1 {
+    color: #007bff;
+  }
+  
+  #wordle-container {
+    margin: 20px;
+  }
+  
+  #guess-input {
+    padding: 5px;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  
+  #guess-button,
+  #reset-button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  #feedback-container {
+    margin: 20px;
+  }
+  
+  #keyboard-container {
+    margin-top: 40px;
+  }
+  
+  .keyboard-row {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .keyboard-key {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: #f1f1f1;
+  }
+  
+  .used-letters {
+    margin-top: 20px;
+    font-size: 20px;
+  }
+
+
+  /* ... (previous styles) ... */
+
+#feedback-container {
+    margin: 20px;
+  }
+  
+  .feedback-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+  }
+  
+  .letter-square {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+  }
+  
+  .keyboard-key {
+    /* ... (existing styles) ... */
+    transition: background-color 0.2s ease-in-out; /* Add transition effect for smoother color change */
+    font-weight: bold;
+  }
+  
+  .keyboard-key.correct-location {
+    background-color: green;
+  }
+  
+  .keyboard-key.correct-letter {
+    background-color: #c8b653;
+  }
+  
+  .keyboard-key.incorrect-letter {
+    background-color: gray;
+  }
+  
+
+  /* ... (previous styles) ... */
+
+.color-square {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+  }
+  
+  #color-description {
+    margin-top: 20px;
+  }
+  
+  #color-description h2 {
+    color: #007bff;
+  }
